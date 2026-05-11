@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "description": "Index of all knowledge in this second brain. Each entry helps Claude route questions to the right source.",
+  "owner": "Art Fogelstrom",
+  "brand": "The Experience Advantage",
+  "voice_anchor": "knowledge/voice/style_guide.md",
+  "brand_anchor": "knowledge/voice/brand.md",
+  "notebooklm_notebooks": [],
+  "sources": [
+    {
+      "id": "voice-newsletters-intro-series",
+      "path": "knowledge/voice/newsletters/",
+      "type": "voice-anchor",
+      "title": "Experience Advantage Insider — Intro Series (Posts 1-4)",
+      "topics": ["voice", "brand", "origin-story", "audience", "offerings"],
+      "use_for": ["voice matching", "tone calibration", "brand context", "thesis reinforcement"],
+      "added": "2026-05-11"
+    },
+    {
+      "id": "style-guide",
+      "path": "knowledge/voice/style_guide.md",
+      "type": "rules",
+      "title": "Voice & Style Guide",
+      "topics": ["voice", "rules", "self-check"],
+      "use_for": ["every draft must pass this self-check"],
+      "added": "2026-05-11"
+    },
+    {
+      "id": "brand-summary",
+      "path": "knowledge/voice/brand.md",
+      "type": "rules",
+      "title": "Brand Summary — The Experience Advantage",
+      "topics": ["brand", "audience", "offerings", "positioning"],
+      "use_for": ["audience targeting", "offering placement", "thesis grounding"],
+      "added": "2026-05-11"
+    }
+  ],
+  "drafts": [],
+  "chats": []
+}

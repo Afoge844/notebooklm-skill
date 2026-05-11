@@ -12,6 +12,10 @@ data/**/*
 # Claude-specific
 .claude/
 *.claude
+# Allow project skills to be committed (auth/state remain ignored above)
+!.claude/
+!.claude/skills/
+!.claude/skills/**
 
 # Python
 __pycache__/
